@@ -14,3 +14,4 @@ yarn.lock
 
 # TUS uploads temp directory
 tmp/tus-uploads/
+.yarn/install-state.gz
