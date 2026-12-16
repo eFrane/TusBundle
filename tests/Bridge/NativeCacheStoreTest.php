@@ -46,6 +46,7 @@ class NativeCacheStoreTest extends TestCase
         $this->assertTrue($this->nativeCacheStore->delete($key));
     }
 
+    #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
     public function testGetMissingKeyThrowsException(): void
     {
         $this->expectException(NativeCacheStoreException::class);
