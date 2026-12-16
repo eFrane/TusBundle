@@ -21,6 +21,10 @@
 * Fixed the file cache store being registered in the container even when it has no class
 * Migrated the docs to VitePress
 * Updated dev tooling: PHPStan 2 at level 9, PHPUnit 11+ configuration, PHP-CS-Fixer with PHP 8.3 rules
+* Ignored the two `predis/predis` advisories (PKSA-f9j7-4qg7-xnh7, PKSA-b567-hr8h-6y87) in the
+  audit config: `ankitpokhrel/tus-php` 2.4 pins `predis/predis` to `^2.0.3` and no fixed 2.x
+  release exists. The vulnerable code paths (cluster/replication connections, MONITOR parsing)
+  are not used by the standalone `RedisStore` this bundle bridges to.
 
 ## v0.6
 
