@@ -10,7 +10,7 @@ reduce the friction and manual typing when using `tus-php` with Symfony.
 
 ## Versions Support
 
-The Bundle currently supports Symfony **6.4+ / 7.x / 8.x**, changes to this will be published here 
+The Bundle currently supports Symfony **7.x**, changes to this will be published here 
 in and in the release notes.
 
 ## Installation and Quickstart
