@@ -2,6 +2,8 @@
 
 ## NEXT RELEASE
 
+## v1.0
+
 * **BREAKING** PHP 8.3 or higher is now required (previously PHP 8.1)
 * **BREAKING** Symfony 6.4 support is dropped, this bundle requires Symfony 7 or 8 now
 * **BREAKING** `nesbot/carbon` was upgraded to `^3.0` (previously `^2.73`)
