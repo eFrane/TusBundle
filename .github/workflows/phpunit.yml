@@ -12,22 +12,6 @@ on:
       - 'composer.lock'
 
 jobs:
-  phpunit8_2:
-    name: PHPUnit @ PHP 8.2
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.head_ref }}
-
-      - uses: php-actions/composer@v6
-        with:
-          php_version: 8.2
-
-      - uses: php-actions/phpunit@v3
-        with:
-          php_version: 8.2
-
   phpunit8_3:
     name: PHPUnit @ PHP 8.3
     runs-on: ubuntu-latest
@@ -40,9 +24,23 @@ jobs:
         with:
           php_version: 8.3
 
-      - uses: php-actions/phpunit@v3
+      - name: Run PHPUnit
+        run: vendor/bin/phpunit
+
+  phpunit8_4:
+    name: PHPUnit @ PHP 8.4
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
         with:
-          php_version: 8.3
+          ref: ${{ github.head_ref }}
+
+      - uses: php-actions/composer@v6
+        with:
+          php_version: 8.4
+
+      - name: Run PHPUnit
+        run: vendor/bin/phpunit
 
   phpunit_latest:
     name: PHPUnit @ PHP latest
@@ -56,6 +54,5 @@ jobs:
         with:
           php_version: latest
 
-      - uses: php-actions/phpunit@v3
-        with:
-          php_version: latest
+      - name: Run PHPUnit
+        run: vendor/bin/phpunit
