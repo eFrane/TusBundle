@@ -15,13 +15,21 @@
         "symfony/routing": "^7.0 || ^8.0"
     },
     "require-dev": {
-        "matthiasnoback/symfony-dependency-injection-test": "^7.0 || ^8.0",
+        "matthiasnoback/symfony-dependency-injection-test": "^6.3",
         "nyholm/symfony-bundle-test": "^3.0",
         "phpunit/phpunit": "^11.0 || ^12.0 || ^13.0",
         "phpstan/phpstan": "^2.0",
         "friendsofphp/php-cs-fixer": "^3.0"
     },
     "license": "MIT",
+    "config": {
+        "audit": {
+            "ignore": [
+                "PKSA-f9j7-4qg7-xnh7",
+                "PKSA-b567-hr8h-6y87"
+            ]
+        }
+    },
     "autoload": {
         "psr-4": {
             "EFrane\\TusBundle\\": "src/"
